@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtimpson23232.github.io/what-personal-injury-law-firm-seo-actually-costs-in-2026-and-what-you-get-at-eac/sitemap.xml
